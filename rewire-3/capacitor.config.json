@@ -1,0 +1,8 @@
+{
+  "appId": "com.rewire.game3",
+  "appName": "REWIRE 3",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0c0a12"
+  }
+}

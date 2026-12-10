@@ -1,0 +1,30 @@
+// Easter egg REWIRE 3. Semua dimainkan DI DALAM game (tidak membuka aplikasi lain),
+// kecuali tombol opsional "BUKA TIKTOK" yang hanya terbuka bila pemain menekannya sendiri.
+// where: { room, dx, dy } (relatif terhadap ruangan) atau { x, y } (tile dunia luar)
+export const EGGS = [
+  { id: 'musicbox', title: 'Kotak Musik Terkutuk', img: 'meme_frame', where: { room: 'inn_S', dx: 13, dy: 9 }, kind: 'rickroll', hide: true,
+    lines: ['Sebuah kotak musik tua. Ada tulisan: "Lagu ini tidak akan pernah mengecewakanmu."', 'Kau memutar engkolnya...'] },
+  { id: 'ghost', title: 'Penghuni Rumah Kosong', img: null, where: { room: 'house2_M', dx: 5, dy: 3 }, kind: 'jumpscare', night: true,
+    lines: ['Rumah ini sunyi... terlalu sunyi.', 'Ada yang berbisik di belakangmu...'] },
+  { id: 'meme1', title: 'Slime Mantan Pegawai', img: 'meme_slime', where: { room: 'house1_S', dx: 3, dy: 1 }, kind: 'meme',
+    lines: ['Lukisan slime biru dengan tulisan:', '"Dulu aku pegawai kantoran. Tertabrak truk. Sekarang aku slime. Setidaknya tidak ada lembur."'] },
+  { id: 'meme2', title: 'Tengkorak Menunggu Balasan', img: 'meme_skeleton', where: { room: 'dungeon_M', dx: 4, dy: 2 }, kind: 'meme',
+    lines: ['Poster tengkorak duduk memegang batu ajaib:', '"Aku menunggu dia membalas pesanku..." (sudah 300 tahun)'] },
+  { id: 'meme3', title: 'Naga Takut Kecoa', img: 'meme_dragon', where: { room: 'inn_D', dx: 4, dy: 1 }, kind: 'meme',
+    lines: ['Lukisan naga merah berdiri di atas meja, ketakutan.', 'Di lantai: seekor kecoa kecil. Judul: "Raja Segala Raja."'] },
+  { id: 'meme4', title: 'Goblin Cari WiFi', img: 'meme_goblin', where: { room: 'house1_E', dx: 3, dy: 1 }, kind: 'meme',
+    lines: ['Lukisan goblin mengangkat tongkat tinggi-tinggi:', '"Satu batang lagi... satu batang lagi sinyalnya..."'] },
+  { id: 'tiktok', title: 'Batu Ajaib Kenta', img: 'phone', where: { x: 191, y: 177 }, kind: 'tiktok',
+    lines: ['Ponsel milik Kenta! Masih menyala dengan sisa baterai 3%.', 'Di layar ada akun yang terbuka...'] },
+  { id: 'truck', title: 'Truk Isekai', img: 'truck', where: { x: 216, y: 190 }, kind: 'truck',
+    lines: ['Sebuah TRUK. Di dunia fantasi. Mesinnya masih hangat.', 'Klaksonnya berbunyi sendiri: TIIIN!', 'Semua anggota tim mundur tiga langkah.', 'Giri: "Tidak. Terima kasih. Kami sudah ter-isekai."'] },
+  { id: 'cat', title: 'Kucing Oren Azura', img: 'cat', where: { x: 46, y: 200 }, kind: 'talk',
+    lines: ['Kucing oren menatapmu.', 'Kucing: "Apa lihat-lihat? Belum pernah lihat kucing bicara?"', 'Kucing: "Dulu aku penyihir agung. Sekarang aku kucing. Gara-gara salah baca mantra."', 'Kucing: "Bawa ikan, baru kita bicara lagi."'] },
+  { id: 'statue', title: 'Patung Sang Pencipta', img: null, where: { x: 142, y: 121 }, kind: 'statue',
+    lines: ['Patung batu seseorang memegang pena ajaib.', 'Prasasti: "Untuk FvLL, Sang Pencipta Dunia. Terima kasih sudah membuat kami."', 'Kau merasa sedang diperhatikan... dengan penuh kasih sayang.'] },
+  { id: 'fountain', title: 'Air Mancur Harapan', img: null, where: { x: 149, y: 118 }, kind: 'fountain',
+    lines: ['Air mancur alun-alun Solaria. Ada banyak koin di dasarnya.'] },
+  { id: 'throne', title: 'Kursi Raja', img: null, where: { room: 'castle_S', dx: 12, dy: 2 }, kind: 'throne',
+    lines: ['Singgasana Raja Aldric. Empuk sekali kelihatannya...', 'Kau duduk sebentar.', 'Raja Aldric: "EHEM."', 'Kau berdiri secepat kilat.'] },
+];
+export const TIKTOK = { handle: '@FvLLNetw', url: 'https://www.tiktok.com/@FvLLNetw' };
